@@ -150,7 +150,7 @@ void MainPanel::timerCallback()
 void MainPanel::paint (juce::Graphics& g)
 {
     paintBackdrop (g);
-    paintJacks (g);
+    // paintJacks (g);
     paintEnclosure (g);
     paintCyanBorder (g);
     paintTopMark (g);
